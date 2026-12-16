@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 460｜Pastel Guide Map: keeps the photograph above and redraws the lower half as a Japanese flat line-art wayfinding illustration in pale tinted negative space, with shifted icons in a scenery band. Even outlines, flat hard-edged fills and layered silhouettes; depth is only overlap, not gradients. Hues follow the photo: a high-key pastel of low-contrast colour and warm accents, bright and clear. Sides rise around the axis, unevenly; the band runs off left, right and bottom, the top stays open. A few symbols sit in the open tint. Title and small subtitle name a place or object from the photo. A bubble above holds one short line in any language; Chinese, when used, is simplified, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-460 or asks for a pastel guide map, flat line-art wayfinding or tinted scenery band from a photo.",
+  "short_description": "淡彩导览：上半留着照片，下半收成高调粉彩的单线平涂导览，谷形景物托住标题和一句对白",
+  "zh-CN": {
+    "name": "淡彩导览",
+    "tagline": "上半留着照片，下半收成高调粉彩的单线平涂导览，谷形景物托住标题和一句对白。",
+    "look": "上半留着原照片，真实的摄影风貌还在，新加的字都在下半。下半把照片里的主体、物件和空间收成图标一样的符号，尺度错开，叠成一条起伏的景物带：等粗的单线封边，没有渐变的硬边平涂，剪影一层层叠上，远近靠遮挡，不靠明暗；颜色随照片走，锁在高调粉彩里，弱对比的邻近色铺开，暖色只作点缀，干净通透，明朗友善。两侧高起，托住中轴，左右一边更重；景物带从左、右、底边出血，顶边留出匀齐的空白，中上整片是淡淡的有色留白，只散着几枚小符号。中轴偏上是一行标题加小副题，取照片里的地点或物件，像导览图封面上的字，高处一个气泡里一句短对白；语种不限，用到中文时写简体，不写感悟。",
+    "traits": [
+      "等粗单线封边",
+      "无渐变硬边平涂",
+      "高调粉彩邻近色",
+      "谷形起伏景物带",
+      "标题、副题与气泡对白"
+    ],
+    "good": [
+      "景物层次清楚的地方：山谷村落、海边栈桥、粉墙巷道、花田",
+      "一件能认出的东西：一只猫、一辆自行车、一杯咖啡、一支冰淇淋",
+      "有空间关系的生活场面：窗边的座位、草地上的人、举起的一张照片"
+    ],
+    "poor": [
+      "要渐变、光影塑形或暗调高反差的需求，下半只用平涂和遮挡，并锁在高调粉彩",
+      "要写感悟、长文或多段说明的需求，只有一行标题、小副题和一句短对白",
+      "没有地点、物件或空间结构的抽象画面，收不成景物带",
+      "满是招牌和细碎文字的照片，下半会把它们收成符号"
+    ]
+  },
+  "en": {
+    "name": "Pastel Guide Map",
+    "tagline": "Keeps the photo above and redraws below it a pastel flat-line guide map, with a title and one short line.",
+    "look": "The upper half keeps the photograph as it was taken, and any new lettering sits below. The lower half turns the subject, the objects and the space into icon-like symbols, stacked at uneven scale into an undulating band of scenery: one even outline weight, hard-edged flat colour with no gradients, and silhouettes layered so near and far come from overlap, not from light and shadow. Hues follow the photo but stay a high-key pastel of close, low-contrast colour, with warm accents, clean, translucent, bright and friendly. Both sides rise and cradle the middle, one side heavier than the other; the band runs off the left, right and bottom, an even margin holds the top, and the upper middle is one pale tinted field with only a few small symbols. A title and a small subtitle sit on that axis, naming a place or an object from the photo, like the lettering on a guide-map cover, and a bubble above holds one short spoken line; any language, simplified characters when Chinese is used, and no musings.",
+    "traits": [
+      "Even single-line contour",
+      "Hard-edged flat colour, no gradients",
+      "High-key pastel of close hues",
+      "Valley-shaped scenery band",
+      "Title, subtitle and speech bubble"
+    ],
+    "good": [
+      "A place with clear layers: a valley village, a pier, a pastel alley, a flower field",
+      "One recognisable thing: a cat, a bicycle, a cup of coffee, an ice cream",
+      "A small scene with spatial structure: a seat by a window, a person in a meadow, a hand holding a photo"
+    ],
+    "poor": [
+      "Requests for gradients, modelled light and shadow, or a dark high-contrast palette; the lower half stays flat, overlapped and high-key pastel",
+      "Requests for musings, long copy or several text blocks; only a title, a small subtitle and one short spoken line",
+      "Abstract images with no place, object or spatial structure to turn into a scenery band",
+      "Photos whose interest is dense signage and tiny print, which the lower half reduces to symbols"
+    ]
+  },
+  "ja": {
+    "name": "淡彩案内図",
+    "tagline": "写真の上半分を残し、下半分を淡彩の平塗り線描で案内図にします。",
+    "look": "上半分は元の写真のまま、撮られたときの見え方を残し、新しい文字は下半分に置きます。下半分では主体と物、空間の成り立ちをアイコンのような記号にまとめ、大きさをずらしながら起伏のある景物の帯へ重ねます。線は同じ太さの一本、塗りはにじまない硬い平塗りで、影の濃淡ではなく形の重なりで奥行きを出し、色は写真に沿いながら高調の淡彩に固定し、近い色を弱く揃え、暖かい色はところどころに添えるだけで、明るく親しみやすいです。左右は高く持ち上がって中軸を受け、左右の重さは揃えず、景物の帯は左と右と下へ抜け、上辺だけ均等な余白を残し、中央の上は淡い色の空きで、小さな記号がいくつか散るだけです。中軸のやや上に題と小さな副題を置き、写真の場所か物の名を案内図の表紙のように書き、高い位置の吹き出しに短い会話を一句。言語は自由で、中国語を使うときは簡体字、感想は書きません。",
+    "traits": [
+      "同じ太さの単線",
+      "にじまない硬い平塗り",
+      "高調の淡彩と近い色",
+      "谷形の景物の帯",
+      "題と副題と吹き出し"
+    ],
+    "good": [
+      "層のはっきりした場所：谷の集落、桟橋、淡い壁の路地、花畑",
+      "一つで足りるもの：猫、自転車、一杯のコーヒー、ソフトクリーム",
+      "空間の関係がある場面：窓辺の席、草地の人、掲げた一枚の写真"
+    ],
+    "poor": [
+      "グラデーション、光と影での立体、暗い高コントラストにしたい場合（下半分は平塗りと重なり、高調の淡彩のままです）",
+      "感想や長い文章、いくつもの文塊を書きたい場合（題、小さな副題、短い会話の一句だけです）",
+      "場所も物も空間の成り立ちもない抽象的な画面（景物の帯にまとめられません）",
+      "看板と細かい文字が主役の写真（下半分は記号にまとめます）"
+    ]
+  },
+  "ko": {
+    "name": "담채 안내도",
+    "tagline": "사진의 위쪽은 두고, 아래쪽을 담채 평칠의 선묘 안내도로 바꿉니다.",
+    "look": "위쪽은 원래 사진 그대로 두고, 새로 넣는 글자는 아래쪽에만 둡니다. 아래쪽은 주체와 사물, 공간의 짜임을 아이콘 같은 기호로 줄여 크기를 어긋나게 포개어 오르내리는 풍경 띠로 만듭니다. 선은 같은 굵기의 한 줄, 칠은 번짐 없는 단단한 평칠이며, 멀고 가까움은 명암이 아니라 겹침으로 내고, 색은 사진을 따르되 높은 키의 담채로 고정하고, 가까운 색을 약한 대비로 맞추며 따뜻한 색은 점점이 찍고, 맑고 다정합니다. 양쪽이 높아져 가운데 축을 받치고 좌우 무게는 같지 않으며, 풍경 띠는 왼쪽과 오른쪽, 아래로 잘려 나가고, 위쪽 가장자리만 고른 여백을 두며, 가운데 위는 옅은 색의 빈칸에 작은 기호 몇 개만 흩어 둡니다. 축에서 조금 위에 제목과 작은 부제를 두고 사진 속 장소나 사물의 이름을 안내도 표지처럼 쓰며, 높은 곳의 말풍선에 짧은 대화 한 줄을 넣습니다. 언어는 자유이고, 중국어를 쓸 때는 간체이며, 감상은 쓰지 않습니다.",
+    "traits": [
+      "같은 굵기의 단일선",
+      "번짐 없는 단단한 평칠",
+      "높은 키의 담채와 가까운 색",
+      "골짜기형 풍경 띠",
+      "제목, 부제와 말풍선"
+    ],
+    "good": [
+      "층이 분명한 장소: 골짜기 마을, 잔교, 옅은 벽의 골목, 꽃밭",
+      "하나로 충분한 것: 고양이, 자전거, 커피 한 잔, 소프트아이스크림",
+      "공간 관계가 있는 장면: 창가 자리, 초지의 사람, 들어 올린 사진 한 장"
+    ],
+    "poor": [
+      "그라데이션, 빛과 그림자로 입체, 어두운 고대비를 원하는 경우(아래쪽은 평칠과 겹침, 높은 키의 담채로 고정됩니다)",
+      "감상이나 긴 글, 여러 덩어리의 글을 원하는 경우(제목, 작은 부제, 짧은 대화 한 줄뿐입니다)",
+      "장소도 사물도 공간의 짜임도 없는 추상 화면(풍경 띠로 모으기 어렵습니다)",
+      "간판과 잘게 적힌 글자가 주인공인 사진(아래쪽은 기호로 줄입니다)"
+    ]
+  },
+  "ar": {
+    "name": "دليل الباستيل",
+    "tagline": "يبقي الصورة في الأعلى ويحوّل الأسفل إلى خريطة إرشاد بخطوط مسطحة وألوان باستيل.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، وتُوضع الكتابة المضافة في النصف السفلي. يختزل النصف السفلي العنصر والأشياء وبنية المكان إلى رموز تشبه الأيقونات، متراكبة بمقاييس متباينة في شريط مشهد متموج: خط واحد بسمك ثابت، وملء مسطح بحافة صلبة من دون تدرج، وطبقات من الصور الظلية يأتي فيها القرب والبعد من التراكب لا من الضوء والظل. تتبع الألوان الصورة وتستقر في باستيل فاتح شديد الإضاءة، بألوان متقاربة ضعيفة التباين ولمسات دافئة، نظيفة وشفافة ومشرقة وودودة. يرتفع الجانبان حول المحور بثقل غير متكافئ، ويخرج شريط المشهد من اليسار واليمين والأسفل، وتبقى للأعلى حاشية مستوية، وأعلى الوسط فراغ ملون باهت فيه بضعة رموز صغيرة فقط. على المحور عنوان وسطر فرعي صغير يسميان مكاناً أو شيئاً من الصورة، ككتابة غلاف خريطة إرشاد، وفقّاعة في الأعلى بجملة حوار قصيرة. اللغة حرة، والصينية عند استخدامها بالرسم المبسط، ومن دون خواطر.",
+    "traits": [
+      "خط واحد بسمك ثابت",
+      "ملء مسطح بلا تدرج",
+      "باستيل فاتح بألوان متقاربة",
+      "شريط مشهد على هيئة واد",
+      "عنوان وسطر فرعي وفقّاعة"
+    ],
+    "good": [
+      "مكان بطبقات واضحة: قرية في واد، رصيف بحري، زقاق بجدران فاتحة، حقل زهور",
+      "شيء واحد يُعرف: قطة، دراجة، فنجان قهوة، مثلجات",
+      "مشهد صغير فيه علاقة مكانية: مقعد عند نافذة، شخص في مرج، يد ترفع صورة"
+    ],
+    "poor": [
+      "طلب التدرج، أو تشكيل بالضوء والظل، أو لوحة داكنة عالية التباين؛ يبقى الأسفل مسطحاً بالتراكب وباستيل فاتح",
+      "طلب خواطر أو نص طويل أو كتل كتابة كثيرة؛ عنوان وسطر فرعي صغير وجملة حوار قصيرة فقط",
+      "صورة مجردة بلا مكان أو شيء أو بنية مكان تُجمع في شريط مشهد",
+      "صور قوامها اللافتات والكتابة الدقيقة، إذ يختزلها النصف السفلي إلى رموز"
+    ]
+  }
+}
