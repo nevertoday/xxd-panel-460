@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 460｜Pastel Guide Map: keeps the photograph above and redraws the lower half as a Japanese flat line-art wayfinding illustration in pale tinted negative space, with shifted icons in a scenery band. Even outlines, flat hard-edged fills and layered silhouettes; depth is only overlap, not gradients. Hues follow the photo: a high-key pastel of low-contrast colour and warm accents, bright and clear. Sides rise around the axis, unevenly; the band runs off left, right and bottom, the top stays open. A few symbols sit in the open tint. Title and small subtitle name a place or object from the photo. A bubble above holds one short line in any language; Chinese, when used, is simplified, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-460 or asks for a pastel guide map, flat line-art wayfinding or tinted scenery band from a photo.",
-  "short_description": "淡彩导览：上半留着照片，下半收成高调粉彩的单线平涂导览，谷形景物托住标题和一句对白",
+  "short_description": "粉彩大标题·等粗单线描边·景区导览图：上半留着照片，下半收成高调粉彩的单线平涂导览，谷形景物托住标题和一句对白",
   "zh-CN": {
-    "name": "淡彩导览",
+    "name": "粉彩大标题·等粗单线描边·景区导览图",
+    "old_name": "淡彩导览",
+    "open": "雨天窗边的一杯咖啡，到下半截竟印成景点导览图，高处还飘着气泡招呼人。再阴沉的照片，也会被洗成浅亮粉彩。",
+    "points": [
+      {
+        "title": "先读标题再滑到咖啡",
+        "text": "窗边咖啡馆那张，原图四周黑影重。成品改用浅亮粉彩平涂，把景物压到下方两侧，上方留出大片奶白底。眼睛先被最重的深棕标题吸住，再顺着绿叶和窗帘围出的开口滑到右下咖啡杯。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "敞口海面硬兜出山谷",
+        "text": "海边栈桥那张，原图木桥平直、海面敞着口。成品偏在左补草坡栅栏、右堆粉白云，硬把平海兜成小山谷，视线不再往两侧散开，稳稳收拢到中间的「Tybee Pier」标题上。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "画之前先拆成两步：第一步搭谷形构图，景物压在下方，左右高中间低，把上方淡彩留给标题和气泡；第二步锁死等粗单线封边和无渐变平涂，只靠遮挡分远近，画面自然清爽。",
+    "trick_prompt": "日式扁平线描导览插画，景物在下方呈左右高中间低的谷形，上方淡彩空地排标题与气泡；等粗单线封边，粉彩无渐变平涂，靠遮挡分远近。",
+    "when": "旅行风景或日常一角都行：山谷村落、海边栈桥、花田，或窗边咖啡。",
     "tagline": "上半留着照片，下半收成高调粉彩的单线平涂导览，谷形景物托住标题和一句对白。",
     "look": "上半留着原照片，真实的摄影风貌还在，新加的字都在下半。下半把照片里的主体、物件和空间收成图标一样的符号，尺度错开，叠成一条起伏的景物带：等粗的单线封边，没有渐变的硬边平涂，剪影一层层叠上，远近靠遮挡，不靠明暗；颜色随照片走，锁在高调粉彩里，弱对比的邻近色铺开，暖色只作点缀，干净通透，明朗友善。两侧高起，托住中轴，左右一边更重；景物带从左、右、底边出血，顶边留出匀齐的空白，中上整片是淡淡的有色留白，只散着几枚小符号。中轴偏上是一行标题加小副题，取照片里的地点或物件，像导览图封面上的字，高处一个气泡里一句短对白；语种不限，用到中文时写简体，不写感悟。",
     "traits": [
